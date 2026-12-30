@@ -1,4 +1,4 @@
-def kelime_say(metin, n=3):
+def kelime_say(metin, n=4):
     metin = metin.lower()
     for isaret in [",", ".", ";"]:
         metin = metin.replace(isaret, " ")
