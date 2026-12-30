@@ -1,5 +1,6 @@
-import numpy as np
-import pandas as pd
+def ekle(x, liste=[]):
+    liste.append(x)
+    return liste
 
-print(np.arange(5) * 2)
-print(pd.DataFrame({"gun": [1, 2], "konu": ["kurulum", "python"]}))
+print(ekle(1))
+print(ekle(2))
